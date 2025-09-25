@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .section {
+    width: 200px;
+    min-height: 300px;
+    border: 1px solid #ccc;
+    padding: 8px;
+  }
+  
+  .draggable-item {
+    background-color: #e0e0e0;
+    padding: 8px;
+    margin-bottom: 8px;
+    cursor: move;
+  }
+  

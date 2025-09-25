@@ -1,0 +1,33 @@
+<div class="container">
+  <!-- Section 1 -->
+  <div
+    class="section"
+    cdkDropList
+    (cdkDropListDropped)="drop($event, 'section1')"
+    cdkDropListSortingDisabled="true"
+  >
+    <div
+      class="draggable-item"
+      *ngFor="let item of section1Items"
+      cdkDrag
+    >
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div
+    class="section"
+    cdkDropList
+    (cdkDropListDropped)="drop($event, 'section2')"
+    cdkDropListSortingDisabled="true"
+  >
+    <div
+      class="draggable-item"
+      *ngFor="let item of section2Items"
+      cdkDrag
+    >
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+</div>
